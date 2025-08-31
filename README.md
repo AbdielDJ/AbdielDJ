@@ -22,13 +22,17 @@ Hi, I'm Abdiel De Jesus!
 <hr>
 
 <pre>
-💻 I am a self taught Full Stack Developer and a Machine Learning Developer
-📚 I have a Bachelors in Computer Science from the University Cadi Ayyad at Morocco
-📝 I have a strong interest in Data Science and Artificial Intelligence
-🔭 Working on Deep Learning & Machine Learning
-🌱 Learning about Computer Vision and Machine Learning stuff
-🌟 Main languages: Python, JavaScript
-🚩 Interested in Full Stack Machine Learning Application development
+🎓 Enfocado en crecer como desarrollador de software y mejorar día a día.
+
+🗄️ Conocimientos en bases de datos y fundamentos de ingeniería de software.
+
+⚡ Me gusta mucho el hardware y estar al tanto de la tecnología.
+
+🏀 Fanático del baloncesto (mi deporte favorito).
+
+🏋️ Disciplinado con el ejercicio y el gym.
+
+🎮 Disfruto de actividades como videojuegos, diseño y aprender cosas nuevas.
 </pre>
 <hr>
 
