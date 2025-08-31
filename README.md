@@ -1,23 +1,23 @@
 <h1 align="center">
 Hi, I'm Abdiel De Jesus!
-	<a href="https://github.com/AbdielDeJesus" target="_self">
+	<a href="https://github.com/AbdielDJ" target="_self">
 		<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
 	</a>
 </h1>
 
 <p align="center">
-	<a href="https://github.com/AbdielDeJesus">
-		<img src="https://komarev.com/ghpvc/?username=AbdielDeJesus&label=Profile%20views&color=0e75b6&style=flat" alt="AbdielDeJesus" />
+	<a href="https://github.com/AbdielDJ">
+		<img src="https://komarev.com/ghpvc/?username=AbdielDJ&label=Profile%20views&color=0e75b6&style=flat" alt="AbdielDJ" />
 	</a>
-	<a href="https://github.com/AbdielDeJesus">
-		<img src="https://img.shields.io/github/followers/AbdielDeJesus?label=Followers" alt="AbdielDeJesus" />
+	<a href="https://github.com/AbdielDJ">
+		<img src="https://img.shields.io/github/followers/AbdielDJ?label=Followers" alt="AbdielDJ" />
 	</a>
 </p>
 
 <br/>
 
 <p align="center">
-	<a href="https://github.com/AbdielDeJesus">
+	<a href="https://github.com/AbdielDJ">
 		<img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineering+Student;Web+Developer;Basketball+Fan;Always%20learning%20new%20things&center=true&width=380&height=45">
 	</a>
 </p>
@@ -46,7 +46,8 @@ Hi, I'm Abdiel De Jesus!
 <p align="center">
 	<a href="https://discordapp.com/users/564273672706064405" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
 	<a href="https://www.instagram.com/abdiel_officiall/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234981169-2dd1e58f-4b7e-468c-8213-034ba62156c3.png" alt="instagram" height="50" width="50" /></a>
-	<a href="mailto:abdiel.dejesus@example.com" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="email" height="50" width="50" /></a>
+	<a href="https://x.com/abdieldejesus12" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234980676-61bfb021-ecc8-48f7-88e6-34c1b06c4a58.png" alt="twitter" height="50" width="50" /></a> 
+	<a href="mailto:abdieldejesus03@gmail.com" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="email" height="50" width="50" /></a>
 </p>
 
 ## 🛠️ My Favorite Tools
@@ -71,10 +72,11 @@ Hi, I'm Abdiel De Jesus!
 
 ## 📊 GitHub Stats
 <p align="center">
-	<img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=AbdielDeJesus&show_icons=true" alt="AbdielDeJesus">
-	<img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=AbdielDeJesus" alt="AbdielDeJesus">
+	<img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=AbdielDJ&show_icons=true" alt="AbdielDJ">
+	<img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=AbdielDJ" alt="AbdielDJ">
 </p>
 
 <p align="center">
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdielDeJesus&langs_count=8&layout=compact" alt="AbdielDeJesus">
+	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdielDJ&langs_count=8&layout=compact" alt="AbdielDJ">
 </p>
+
