@@ -1,7 +1,7 @@
 <h1 align="center">
 Hi, I'm Abdiel De Jesus!
 	<a href="https://github.com/AbdielDJ" target="_self">
-		<img src="https://i.pinimg.com/originals/bf/f2/7e/bff27e1bcc9ed1fc5754817b98d99e1b.png" width="30">
+		<img src="https://pngimg.com/uploads/gun/gun_PNG1359.png" width="30">
 	</a>
 </h1>
 
