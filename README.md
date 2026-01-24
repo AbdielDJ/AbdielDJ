@@ -1,7 +1,7 @@
 <h1 align="center">
 Hi, I'm Abdiel De Jesus!
 	<a href="https://github.com/AbdielDJ" target="_self">
-		< &hearts; width="30">
+		< &hearts;>
 	</a>
 </h1>
 
