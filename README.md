@@ -1,7 +1,7 @@
 <h1 align="center">
 Hi, I'm Abdiel De Jesus!
 	<a href="https://github.com/AbdielDJ" target="_self">
-		<img src="https://giffiles.alphacoders.com/209/209809.gif" width="30">
+		< &hearts; width="30">
 	</a>
 </h1>
 
