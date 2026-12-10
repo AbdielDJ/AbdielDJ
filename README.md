@@ -17,7 +17,7 @@
 <div align="center">
 
 <!-- Si subes tu logo al repo, cambia la ruta por la tuya -->
-<img src="./assets/logo_github_optimizado.png" width="220" alt="Abdiel Logo"/>
+<img src="./logo_github_optimizado.png" width="220" alt="Abdiel Logo"/>
 
 </div>
 
