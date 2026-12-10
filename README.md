@@ -45,3 +45,10 @@ passions:
 alias:
   - El Fénix
 motto: "Discipline, code and keep evolving."
+
+
+## 🐍 Purple Contribution Snake
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/AbdielDJ/AbdielDJ/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+</div>
