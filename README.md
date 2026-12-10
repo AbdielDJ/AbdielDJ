@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Abdiel De Jesus"/>
+  <img src="./banner.gif" width="100%" alt="Abdiel De Jesus"/>
 </div>
 
 <div align="center">
