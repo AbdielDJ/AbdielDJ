@@ -1,82 +1,47 @@
-<h1 align="center">
-Hi, I'm Abdiel De Jesus!
-	<a href="https://github.com/AbdielDJ" target="_self">
-		&hearts;
-	</a>
-</h1>
+<div align="center">
 
-<p align="center">
-	<a href="https://github.com/AbdielDJ">
-		<img src="https://komarev.com/ghpvc/?username=AbdielDJ&label=Profile%20views&color=0e75b6&style=flat" alt="AbdielDJ" />
-	</a>
-	<a href="https://github.com/AbdielDJ">
-		<img src="https://img.shields.io/github/followers/AbdielDJ?label=Followers" alt="AbdielDJ" />
-	</a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d001a,30:2a0050,60:6a00ff,100:b100ff&text=Abdiel%20De%20Jesus&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20•%20Web%20Developer%20•%20El%20F%C3%A9nix&descAlignY=58&animation=fadeIn" />
 
-<br/>
+</div>
 
-<p align="center">
-	<a href="https://github.com/AbdielDJ">
-		<img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineering+Student;Web+Developer;Basketball+Fan;Always%20learning%20new%20things&center=true&width=380&height=45">
-	</a>
-</p>
+<div align="center">
+  
+### 💜 `Aizen x100pre` 💜
 
-<hr>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=BB5CF6&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Abdiel+De+Jesus!;Software+Engineering+Student+at+UFHEC;Frontend+%26+Backend+Developer;JavaScript+%7C+C%23+%7C+Python;Purple+Energy+%2B+Code+%2B+Discipline;Always+learning+new+things..." alt="Typing SVG" />
 
-<pre>
-🎓 Estudiante de Ingeniería de Software en UFHEC.
+</div>
 
-💻 Apasionado por la programación web (JavaScript, C# y Python).
+---
 
-🗄️ Conocimientos en bases de datos y fundamentos de ingeniería de software.
+<div align="center">
 
-⚡ Me gusta mucho el hardware y armar PCs.
+<!-- Si subes tu logo al repo, cambia la ruta por la tuya -->
+<img src="./assets/logo_github_optimizado.png" width="220" alt="Abdiel Logo"/>
 
-🏀 Fanático del baloncesto (mi deporte favorito).
+</div>
 
-🏋️ Disciplinado con el ejercicio y el gym.
+---
 
-🎮 Me gustan los videojuegos, el diseño y aprender cosas nuevas.
-</pre>
+## 🐉 About Me
 
-<hr>
-
-## 🤝 Connect with me
-<p align="center">
-	<a href="https://discordapp.com/users/564273672706064405" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
-	<a href="https://www.instagram.com/abdiel_officiall/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234981169-2dd1e58f-4b7e-468c-8213-034ba62156c3.png" alt="instagram" height="50" width="50" /></a>
-	<a href="https://x.com/abdieldejesus12" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234980676-61bfb021-ecc8-48f7-88e6-34c1b06c4a58.png" alt="twitter" height="50" width="50" /></a> 
-	<a href="mailto:abdieldejesus03@gmail.com" target="blank"><img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="email" height="50" width="50" /></a>
-</p>
-
-## 🛠️ My Favorite Tools
-
-### 👨‍💻 Programming Languages
-<p>
-    <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black">
-    <img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?logo=python&logoColor=white">
-    <img alt="C#" src="https://img.shields.io/badge/C%23-%23239120.svg?logo=c-sharp&logoColor=white">
-    <img alt="SQL" src="https://img.shields.io/badge/SQL-336791.svg?logo=postgresql&logoColor=white">
-</p>
-
-### 💻 Software and Tools
-<p>
-    <img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?logo=git&logoColor=white">
-    <img alt="Visual Studio Code" src="https://img.shields.io/badge/VS%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white">
-    <img alt="Visual Studio" src="https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?logo=visual-studio&logoColor=white">
-    <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white">
-</p>
-
-<br/>
-
-## 📊 GitHub Stats
-<p align="center">
-	<img width="49.5%" src="https://github-readme-stats.vercel.app/api?username=AbdielDJ&show_icons=true" alt="AbdielDJ">
-	<img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=AbdielDJ" alt="AbdielDJ">
-</p>
-
-<p align="center">
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdielDJ&langs_count=8&layout=compact" alt="AbdielDJ">
-</p>
-
+```yaml
+name: Abdiel De Jesus
+location: Dominican Republic 🇩🇴
+university: UFHEC
+career: Software Engineering
+focus:
+  - Web Development
+  - Backend Development
+  - Databases
+  - Software Engineering
+passions:
+  - Basketball
+  - Hardware & PC Building
+  - Gym
+  - Videogames
+  - Design
+  - Anime
+alias:
+  - El Fénix
+motto: "Discipline, code and keep evolving."
