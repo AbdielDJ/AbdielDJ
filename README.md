@@ -1,7 +1,5 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d001a,30:2a0050,60:6a00ff,100:b100ff&text=Abdiel%20De%20Jesus&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20•%20Web%20Developer%20•%20El%20F%C3%A9nix&descAlignY=58&animation=fadeIn" />
-
+  <img src="./banner.png" width="100%" alt="Abdiel De Jesus"/>
 </div>
 
 <div align="center">
